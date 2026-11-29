@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.env
+
+# Firmware / build
+*.elf
+*.bin
+*.hex
+.pio/
+
+# Data & OS
+data/readings/*.csv
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+ref,part,spec,qty,notes
+U1,ESP32 DevKit v1,ESP32-WROOM-32,1,Main MCU
+U2,Differential pressure sensor,SDP3x +/-500 Pa I2C,1,Flow sensing
+U3,microSD module,SPI 3.3V level-shifted,1,Offline logging
+U4,OLED display,SSD1306 128x64 I2C,1,Optional live readout
+U5,LiPo battery,3.7V 1000mAh,1,Portable power
+U6,Charger,TP4056 with protection,1,Battery charging
+R1,Pull-up resistor,10k ohm,1,Button stabilization
+SW1,Tactile switch,Start/stop maneuver,1,INPUT_PULLUP on GPIO 4
+LED1,Status LED,Green 5mm,1,GPIO 2

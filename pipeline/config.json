@@ -1,9 +1,0 @@
-{
-  "sample_rate_hz": 100,
-  "min_duration_s": 1.0,
-  "max_duration_s": 15.0,
-  "min_samples": 10,
-  "max_plausible_volume_l": 12.0,
-  "max_plausible_flow_lps": 20.0,
-  "fev1_window_ms": 1000
-}

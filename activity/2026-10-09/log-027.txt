@@ -1,2 +1,0 @@
-# Activity 2026-10-09 #27
-Peninjauan kasus uji dan perbaikan kecil pada fixture.

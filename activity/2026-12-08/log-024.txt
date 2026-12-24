@@ -1,2 +1,0 @@
-# Activity 2026-12-08 #24
-Penyempurnaan modul utilitas dan pembacaan kode.
